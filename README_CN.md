@@ -13,7 +13,7 @@
 在开始本包的 ROS 2 链路之前，请先在 VR 设备上安装好 VR 遥操作 App。  
 该 App 的 APK 来源仓库：
 
-- `https://github.com/openarmx/openarmx_teleop_vr_apk.git`
+- `https://github.com/foxtech-robotics/openarmx_teleop_vr_apk.git`
 
 > ⚠️ 若 VR 设备未安装并正常运行该 App，桥接节点将无法收到有效的手柄 UDP 数据。
 

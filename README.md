@@ -13,7 +13,7 @@ This directory is the OpenArmX **VR teleoperation pipeline**. It contains two RO
 Before running this ROS 2 teleoperation pipeline, install the VR teleoperation app on your VR device first.  
 APK repository:
 
-- `https://github.com/openarmx/openarmx_teleop_vr_apk.git`
+- `https://github.com/foxtech-robotics/openarmx_teleop_vr_apk.git`
 
 > ⚠️ If this app is not installed and running properly on the VR device, the bridge node cannot receive valid controller UDP data.
 
